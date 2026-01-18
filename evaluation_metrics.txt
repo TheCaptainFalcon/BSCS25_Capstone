@@ -1,0 +1,26 @@
+Evaluation Metrics:
+====================
+
+Base Model:
+Mean Squared Error: 7134881.4126
+Root Mean Squared Error: 2671.1199
+Relative Root Mean Squared Error: 0.2101
+Mean Absolute Error: 1244.5454
+Relative Mean Absolute Error: 0.0979
+R^2 Score: 0.9473
+
+Model with Stratified K-Fold Cross Validation:
+Mean Squared Error: 6523490.7677
+Root Mean Squared Error: 2529.5631
+Relative Root Mean Squared Error: 0.1907
+Mean Absolute Error: 1259.7812
+Relative Mean Absolute Error: 0.0950
+R^2 Score: 0.9559
+
+Optimized Model:
+Mean Squared Error: 151930.8888
+Root Mean Squared Error: 389.7831
+Relative Root Mean Squared Error: 0.0307
+Mean Absolute Error: 60.2450
+Relative Mean Absolute Error: 0.0047
+R^2 Score: 0.9989
